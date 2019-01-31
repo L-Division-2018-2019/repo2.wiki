@@ -39,7 +39,8 @@ Here we propose an innovative “RF Controlled Beach Cleaner Robot”. Cleanline
 RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system shown in video is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning . The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
 Collectively these three electrical motors can we wirelessly driven by a Radio Frequency based Remote control. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
 ## 3.Swachh Bot from SP Robotic Works
-
+![](https://i.ytimg.com/vi/OZ3J1Ctm83A/maxresdefault.jpg)
+fig 3.a
 
 
  
