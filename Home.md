@@ -15,6 +15,17 @@ fig 0.1
 fig 0.2
 # Referred articles:
 ## 1.	FIRST THAI BEACH CLEANING ROBOT DEVELOPED BY PTTEP AND PSU
+
+
+![](http://www.en.psu.ac.th/images/2018/5-16/4-1/n8393_PSUTH171215_04.jpg)
+
+
+
+
+
+![](https://yellrobot.com/wp-content/uploads/2018/09/n8393_PSUTH171215_03-800x445.jpg)
+
+
 PTT Exploration and Production Public Company Limited (PTTEP) found an answer to this issue, in the form of the "PTTEP Love Sea Love Beach" project. Launched in 2016, the project brings the company’s expertise in engineering technology and environmental management in line with international standards, in collaboration with the Department of Mechanical Engineering, Faculty of Engineering. The project partners developed a beach cleaning robot that is able to scavenge the beach efficiently and effectively. This is the first robot of its kind developed in Thailand. The robot is currently being tested in the Songkhla area, where it is used to help preserve the scenery, ecology and environment. 
 Highlights and advantages :
 •	The robot works in a variety of beach environments, both wet and dry. Waste can be collected for recycling or destruction, as appropriate.
