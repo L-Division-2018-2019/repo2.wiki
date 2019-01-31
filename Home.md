@@ -3,6 +3,16 @@
 The task of beach cleaning at present is normally done manually to a large extent and for large scale cleaning big machines are installed, and many other different measures are taken.
 
 
+
+
+![](https://static1.squarespace.com/static/5846d2c0e6f2e12d64d4ca6d/t/585aa22937c5817d2317ad66/1482334768446/?format=500w)
+fig 0.1
+
+
+
+
+![](https://i.ytimg.com/vi/A_ESkZmbL2c/maxresdefault.jpg)
+fig 0.2
 # Referred articles:
 ## 1.	FIRST THAI BEACH CLEANING ROBOT DEVELOPED BY PTTEP AND PSU
 PTT Exploration and Production Public Company Limited (PTTEP) found an answer to this issue, in the form of the "PTTEP Love Sea Love Beach" project. Launched in 2016, the project brings the company’s expertise in engineering technology and environmental management in line with international standards, in collaboration with the Department of Mechanical Engineering, Faculty of Engineering. The project partners developed a beach cleaning robot that is able to scavenge the beach efficiently and effectively. This is the first robot of its kind developed in Thailand. The robot is currently being tested in the Songkhla area, where it is used to help preserve the scenery, ecology and environment. 
