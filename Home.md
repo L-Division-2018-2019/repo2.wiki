@@ -33,7 +33,7 @@ Highlights and advantages :
 It is still in developing and research stage and authorized for the government.
 
 ## 2.RF Controlled Beach Cleaner Robotic Vehicle:
-
+![](http://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
 
 Here we propose an innovative “RF Controlled Beach Cleaner Robot”. Cleanliness is vital and intuitivewhen it comes to public places because huge number of people use beaches and parks for recreational purpose every day. which further increases the risk of spreading of diseases due to dirty environment and rotten garbage.
 RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system shown in video is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning . The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
