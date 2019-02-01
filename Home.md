@@ -32,7 +32,7 @@ PTT Exploration and Production Public Company Limited (PTTEP) found an answer to
 Highlights and advantages :
 •	The robot works in a variety of beach environments, both wet and dry. Waste can be collected for recycling or destruction, as appropriate.
 •	The robot works in a variety of beach environments, both wet and dry. Waste can be collected for recycling or destruction, as appropriate.
-It is still in developing and research stage and authorized for the government.
+It is still in developing and research stage and authorized for the government.[1]
 
 ## 2.RF Controlled Beach Cleaner Robotic Vehicle:
 ![](http://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
@@ -40,9 +40,10 @@ fig 2.a
 
 Here we propose an innovative “RF Controlled Beach Cleaner Robot”. Cleanliness is vital and intuitivewhen it comes to public places because huge number of people use beaches and parks for recreational purpose every day. which further increases the risk of spreading of diseases due to dirty environment and rotten garbage.
 RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system shown in video is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning . The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
-Collectively these three electrical motors can we wirelessly driven by a Radio Frequency based Remote control. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
+Collectively these three electrical motors can we wirelessly driven by a Radio Frequency based Remote control. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.[2]
 ## 3.Swachh Bot from SP Robotic Works
 ![](https://i.ytimg.com/vi/OZ3J1Ctm83A/maxresdefault.jpg)
+[3]
 fig 3.a
 
 
@@ -59,6 +60,62 @@ The Arduino Uno board is a microcontroller based on the ATmega328.It has 14 digi
 The “jumper wire” simply refers to a conducting wire that establishes an electrical connection between two points in a circuit.
 ## Caterpillar wheels :
 It is a continuous band of track plates is driven by two or more wheels. Continuous track vehicle steer by applying more or less drive torque to one side of the vehicle then other and this can be implemented in verity of ways. 
+
+
+TABLE 1.1
+
+
+
+
+SL NO|COMPONENTS OF A PARTS USED|MECHANSIM AND WORKING PRINCIPLE IDENTIFIED|LINKS
+-|-|-|-
+|  | MECHANICAL ELECTRONICS| |
+1|            Dc Motor|Which converts electrical energy to mechanical energy|4.a
+2|            Servo Motor|Pulse width modulation|4.d
+3|ARDUINO               |Converting  digital signal to anolog or vise versa for the working of the connected devices|4.c
+4|          JUMPER WIRES|JUMPER WIRES|4.b
+
+
+
+
+
+
+
+
+
+
+Fig  0.1) https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwisqrWRko7gAhUCNY8KHbEmBe0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA_ESkZmbL2c&psig=AOvVaw3TM8Kl5nSKM5AlVUxViDGe&ust=1548684173905600
+
+
+Fig 0.2) https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwisqrWRko7gAhUCNY8KHbEmBe0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA_ESkZmbL2c&psig=AOvVaw3TM8Kl5nSKM5AlVUxViDGe&ust=1548684173905600
+
+
+Video for above image: https://www.youtube.com/watch?v=A_ESkZmbL2c
+
+
+ [1].http://www.en.psu.ac.th/international/international-news/701-first-thai-beach-cleaning-robot-developed-by-pttep-and-psu
+ [2].https://nevonprojects.com/rf-controlled-beach-cleaner-robotic-vehicle/
+ Video https://www.youtube.com/watch?v=tiD65VBrrRM
+
+
+[3].https://www.google.com/search?q=swachh+Bot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjrspOkk47gAhUGpY8KHdZbDE0Q_AUIDigB&biw=1280&bih=592#imgrc=r98MPl8Zjo5zdM:
+
+
+Video https://www.youtube.com/watch?v=OZ3J1Ctm83A
+
+
+4.a https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=dc+motor
+
+
+4.b https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=jumper+wires&rh=i%3Aaps%2Ck%3Ajumper+wires
+
+4.c https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=arduino&rh=i%3Aaps%2Ck%3Aarduino
+
+
+4.d https://www.amazon.in/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=servo+motor&rh=i%3Aaps%2Ck%3Aservo+motor
+
+
+ 
 
 ***
 
