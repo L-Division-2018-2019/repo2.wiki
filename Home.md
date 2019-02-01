@@ -69,7 +69,7 @@ TABLE 1.1
 
 SL NO|COMPONENTS OF A PARTS USED|MECHANSIM AND WORKING PRINCIPLE IDENTIFIED|LINKS
 -|-|-|-
-|  |MECHANICAL          ELECTRONICS| |
+|  |MECHANICAL .......ELECTRONICS| |
 1|            Dc Motor|Which converts electrical energy to mechanical energy|4.a
 2|            Servo Motor|Pulse width modulation|4.d
 3|ARDUINO               |Converting  digital signal to anolog or vise versa for the working of the connected devices|4.c
