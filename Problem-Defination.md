@@ -17,7 +17,7 @@ How the waste should be collected |Identify functions
 observation and from lit.survey| Requirements
 -|-
 Based on the cost of competing products in market|cost of the machine lie within the range of rs.4000 to rs.5000
-To manage the time|it cleans      area in one hour
+To manage the time|it cleans 500 sq.mts area in one hour
 Based on people need|The size of machine should be    to    area
 Based on people efficiency|The weight of the machine should be   to    kgs
 
@@ -58,13 +58,13 @@ Based on the information gathered through interaction with client,initial survey
 2.The weight of machine should not exceed
 
  
-3.The machine should clean     area in one hour
+3.The machine should clean  500 sq.mts area in one hour
 
 
 ### Revised problem statement:
 
 
-### "Design a beach cleaning machine which should be safe,affordable and user friendly". Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean    area in one hour.
+### "Design a beach cleaning machine which should be safe,affordable and user friendly". Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean 500 sq.mts area in one hour.
 
 
 # 1.4 identify functions
@@ -82,7 +82,7 @@ Based on the information gathered through interaction with client,initial survey
 ### Revised problem statement:
 
 
-### Design a beach cleaning machine which should be safe,affordable and user friendly that should sense and pick the waste and able segregate dry and wet waste. Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean    area in one hour. 
+### Design a beach cleaning machine which should be safe,affordable and user friendly that should sense and pick the waste and able segregate dry and wet waste. Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean 500 sq.mts area in one hour. 
 
 
  
