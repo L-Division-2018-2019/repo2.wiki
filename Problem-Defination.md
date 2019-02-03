@@ -1,4 +1,53 @@
 Questions such as|This questions helps the designer to
+-|-
 how it should be handled?| 
+How much it can cost?|Establish client's objectives
+What are the other features expected?|
+what all waste materials it should collect?|
+What should be the size of machine?| identify constraints
+How much area it should clean in one hour?|
+How the waste should be collected ?|
+                 |Identify functions
+### The information obtained through basic survey and customer interaction and arrive at requirements
+observation and from lit.survey| Requirements
+-|-
+Based on the cost of competing products in market|cost of the machine lie within the range of rs.4000 to rs.5000
+To manage the time|it cleans      area in one hour
+Based on people need|The size of machine should be    to    area
+Based on people efficiency|The weight of the machine should be   to    kgs
+
+
+# 1.1 Identify client's observations
+
+1 Machine must be made safe
+2 Machine must be affordable
+3 Machine should be user friendly
+
+# 1.2 Prioritize the identified design objectives
+Goals | Safety | Cost efficient | User friendly|Score
+-|-|-|-
+Safety|***|1|1|2
+Affordable|0|***|1|1
+User friendly|0|0|***
+Based on the information gathered through interaction with client,initial survey and completing phase
+1.1 The problem statement is formulated as follows
+###" design a beach cleaning machine which should be safe,affordable and user friendly"
+## 1.3 Identify Constraints
+1.Cost of the machine should not exceed rs.5000
+2.The weight of machine should not exceed 
+3.The machine should clean     area in one hour
+### Revised problem statement:
+### "Design a beach cleaning machine which should be safe,affordable and user friendly". Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean    area in one hour.
+## 1.4 identify functions
+1.Machine should sense the waste.
+2.Machine should pick the waste.
+3.Machine should able to segregate dry and wet waste.
+### Revised problem statement:
+### Design a beach cleaning machine which should be safe,affordable and user friendly that should sense and pick the waste and able segregate dry and wet waste. Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean    area in one hour. 
+
+
+ 
+   
+ 
 
  
