@@ -47,7 +47,7 @@ Based on the information gathered through interaction with client,initial survey
 1.1 The problem statement is formulated as follows
 
 
-### "Design a beach cleaning machine which should be safe,affordable and user friendly"
+### "Design a beach cleaning machine which should be safe,affordable and environmental friendly"
 
 
 
@@ -55,7 +55,7 @@ Based on the information gathered through interaction with client,initial survey
 1.Cost of the machine should not exceed rs.5000
 
 
-2.The weight of machine should not exceed
+2.The machin should be light enough to be portable.
 
  
 3.The machine should clean  500 sq.mts area in one hour
@@ -64,7 +64,7 @@ Based on the information gathered through interaction with client,initial survey
 ### Revised problem statement:
 
 
-### "Design a beach cleaning machine which should be safe,affordable and user friendly". Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean 500 sq.mts area in one hour.
+### "Design a beach cleaning machine which should be safe,affordable and environmental friendly". Cost of machine should not exceed rs.5000 which should be light enough to be portable and machine should clean 500 sq.mts area in one hour.
 
 
 # 1.4 identify functions
@@ -82,7 +82,7 @@ Based on the information gathered through interaction with client,initial survey
 ### Revised problem statement:
 
 
-### Design a beach cleaning machine which should be safe,affordable and user friendly that should sense and pick the waste and able segregate dry and wet waste. Cost of machine should not exceed rs.5000 and weight of the machine should not exceed       and machine should clean 500 sq.mts area in one hour. 
+### Design a beach cleaning machine which should be safe,affordable and user friendly that should pick up the waste and drop the sand if any picked and store the waste. Cost of machine should not exceed rs.5000 which should be light enough to be portable machine should clean 500 sq.mts area in one hour. 
 
 
  
