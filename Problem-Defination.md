@@ -24,12 +24,12 @@ Based on people efficiency|The weight of the machine should be   to    kgs
 
 # 1.1 Identify client's observations
 
-1 Machine must be made safe
+1 Machine must be made safe to use
 
 2 Machine must be affordable
 
 
-3 Machine should be user friendly
+3 Machine should be environment friendly
 
 
 # 1.2 Prioritize the identified design objectives
@@ -70,13 +70,13 @@ Based on the information gathered through interaction with client,initial survey
 # 1.4 identify functions
 
 
-1.Machine should sense the waste.
+1.Machine should pick up the waste .
 
 
-2.Machine should pick the waste.
+2.Machine should drop the sand back Incase any picked.
 
 
-3.Machine should able to segregate dry and wet waste.
+3.Machine should store the waste for disposal later .
 
 
 ### Revised problem statement:
