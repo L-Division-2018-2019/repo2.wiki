@@ -2,7 +2,8 @@
 ***
 
 # Existing solutions:
-The task of beach cleaning at present is normally done manually to a large extent and for large scale cleaning big machines are installed, and many other different measures are taken.
+The task of beach cleaning at present is normally done manually to a large extent and for large scale cleaning big machines are installed, and many other different measures are taken.<br>
+## 0.Cleantec Infra Pvt.Ltd. H Barber Surf Rake,Beach Cleaning Machine at Marina Beach
 
 
 
