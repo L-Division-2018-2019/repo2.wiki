@@ -90,7 +90,7 @@ Based on the information gathered through interaction with client,initial survey
 ### Revised problem statement:
 
 
-### Design a beach cleaning machine which should be safe,affordable and user friendly that should pick up the waste and drop the sand if any picked and store the waste. Cost of machine should not exceed rs.5000 which should be light enough to be portable machine should clean 500 sq.mts area in one hour. 
+### Design a beach cleaning machine which should be safe,affordable and user friendly that should pick up the waste and drop the sand if any picked and store the waste. Cost of machine should not exceed rs.5000 which should be light enough to be portable and should clean 500 sq.mts area in one hour. 
 
 
  
