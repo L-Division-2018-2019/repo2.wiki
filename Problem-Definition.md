@@ -30,7 +30,7 @@ Based on people need|The size of machine should be    to    area
 Based on people efficiency|The machine should be light enough to be portable
 
 
-# 1.1 Identify client's observations
+# 1.1 Identify client's objectives
 
 1 Machine must be made safe to use
 
