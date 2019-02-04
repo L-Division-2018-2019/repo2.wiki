@@ -1,4 +1,12 @@
-# CASE STUDY
+ # CASE STUDY
+## Beach Cleaning Machine 
+
+Designers-Rahul Jugati , <br>
+Aditi Joshi , <br>
+ Rounak Bhurat , <br>
+Rahul Pammar <br>
+Client-Deepa ma'am 
+Users-Beach authorities 
 
 Questions such as|This questions helps the designer to
 -|-
