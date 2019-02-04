@@ -93,15 +93,15 @@ Fig 0.2) https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2a
 Video for above image: https://www.youtube.com/watch?v=A_ESkZmbL2c
 
 
- [1].http://www.en.psu.ac.th/international/international-news/701-first-thai-beach-cleaning-robot-developed-by-pttep-and-psu
+ [1].http://www.en.psu.ac.th/international/international-news/701-first-thai-beach-cleaning-robot-developed-by-pttep-and-psu <br>
  [2].https://nevonprojects.com/rf-controlled-beach-cleaner-robotic-vehicle/
- Video https://www.youtube.com/watch?v=tiD65VBrrRM
+ Video https://www.youtube.com/watch?v=tiD65VBrrRM <br>
 
 
 [3].https://www.google.com/search?q=swachh+Bot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjrspOkk47gAhUGpY8KHdZbDE0Q_AUIDigB&biw=1280&bih=592#imgrc=r98MPl8Zjo5zdM:
 
 
-Video https://www.youtube.com/watch?v=OZ3J1Ctm83A
+Video https://www.youtube.com/watch?v=OZ3J1Ctm83A <br>
 
 
 4.a https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=dc+motor
