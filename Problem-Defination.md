@@ -1,9 +1,9 @@
  # CASE STUDY
 ## Beach Cleaning Machine 
 
-Designers-Rahul Jugati , <br>
-Aditi Joshi , <br>
- Rounak Bhurat , <br>
+Designers-Rahul Jugati  <br>
+Aditi Joshi  <br>
+ Rounak Bhurat  <br>
 Rahul Pammar <br>
 Client-Deepa ma'am 
 Users-Beach authorities 
@@ -27,7 +27,7 @@ observation and from lit.survey| Requirements
 Based on the cost of competing products in market|cost of the machine lie within the range of rs.4000 to rs.5000
 To manage the time|it cleans 500 sq.mts area in one hour
 Based on people need|The size of machine should be    to    area
-Based on people efficiency|The weight of the machine should be   to    kgs
+Based on people efficiency|The machine should be light enough to be portable
 
 
 # 1.1 Identify client's observations
