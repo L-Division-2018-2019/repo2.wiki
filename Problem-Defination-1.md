@@ -65,7 +65,7 @@ Version  1.1 The problem statement is formulated as follows
 
 # 1.4 Identify functions
 
-1.movements of machine  are controlled by bluetooth.
+1.
 
 
 
