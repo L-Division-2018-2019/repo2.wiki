@@ -50,16 +50,16 @@ Version  1.1 The problem statement is formulated as follows
 1.Cost of the machine should not exceed rs.5000
 
 
-2.Machine should clean up to 10 mts.
+2.Machine should clean up to 5 mts.
 
  
-3.Machine should work continuously for 3 hours.
+3.Machine should work for a time up to 3 hours.
 
 
 ### Revised problem statement:
 
 ### version1.2
-###  Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.The cost of the machine should not exceed rs.5000 and should be able to clean upto 10 mts and should work continuously for 3 hours.  
+###  Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.The cost of the machine should not exceed rs.5000 and should be able to clean upto 5 mts and should work for a time up to  3 hours.  
 
 
 
