@@ -17,3 +17,58 @@ what all waste materials it should collect?|
 What should be the size of machine?| identify constraints
 How much area it should clean in one hour?|
 How the waste should be collected |Identify functions
+
+# 1.1 Objectives
+
+1.Machine should able to clean the waste on sand.
+
+
+2.Machine should be cost efficient.
+
+
+3.
+
+# 1.2 Prioritize the identified design objectives
+Goals | clean the waste on sand | Cost efficient | |Score
+-|-|-|-|-
+clean the waste on sand|*** |1|1|2
+cost efficient|0|***|1|1
+ U|0|0|***|0
+
+
+Based on the information gathered through interaction with client,initial survey and completing phase
+
+
+Version  1.1 The problem statement is formulated as follows
+
+
+###Design a machine which should clean the waste which is present only on the sand and should be cost efficient.
+
+
+
+# 1.3 Identify Constraints
+1.Cost of the machine should not exceed rs.5000
+
+
+2.Machine should clean up to 10 mts.
+
+ 
+3.Machine should work continuously for 3 hours.
+
+
+### Revised problem statement:
+
+### version1.2
+###Design a machine which should clean the waste which is present only on the sand and should be cost efficient.The cost of the machine should not exceed rs.5000 and should be able to clean upto 10 mtsand should work continuously for 3 hours.  
+
+
+
+# 1.4 Identify functions
+
+1.movements of machine  are controlled by bluetooth.
+
+
+
+
+
+
