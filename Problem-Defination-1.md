@@ -42,7 +42,7 @@ Based on the information gathered through interaction with client,initial survey
 Version  1.1 The problem statement is formulated as follows
 
 
-###Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.
+###  Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.
 
 
 
@@ -59,7 +59,7 @@ Version  1.1 The problem statement is formulated as follows
 ### Revised problem statement:
 
 ### version1.2
-###Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.The cost of the machine should not exceed rs.5000 and should be able to clean upto 10 mts and should work continuously for 3 hours.  
+###  Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.The cost of the machine should not exceed rs.5000 and should be able to clean upto 10 mts and should work continuously for 3 hours.  
 
 
 
