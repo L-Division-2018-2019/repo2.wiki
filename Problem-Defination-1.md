@@ -38,8 +38,8 @@ cost efficient |0|0|***|0
 
 Based on the information gathered through interaction with client,initial survey and completing phase
 
-
-Version  1.1 The problem statement is formulated as follows
+The problem statement is formulated as follows
+###  Version  1.1 
 
 
 ###  Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.
