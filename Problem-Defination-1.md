@@ -65,7 +65,23 @@ Version  1.1 The problem statement is formulated as follows
 
 # 1.4 Identify functions
 
-1.
+1.Machine should pick the waste.
+
+2.Machine should drop the sand if any picked.
+
+
+3.machine should pass the picked waste to container for disposal later.
+
+
+
+### Revised problem statement:
+
+### version1.3
+###  Design a machine which should clean the waste which is present only on the sand and should not struck in sand and should be cost efficient.The cost of the machine should not exceed rs.5000 and should be able to clean upto 5 mts and should work for a time up to  3 hours.Machine should  to pick the waste and should  to drop the sand if any picked and should pass the picked waste to container for disposal later.  
+
+
+
+
 
 
 
