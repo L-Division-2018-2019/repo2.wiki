@@ -5,8 +5,8 @@
                          Table.1 List the inputs,outputs of the system
 Inputs|Outputs
 -|-
-Energy|      
-       |       
+Energy|Mechanical Work     
+       | Garbage      
 
 
 
