@@ -6,15 +6,41 @@
 Inputs|Outputs
 -|-
 Energy|Mechanical Work     
-  |Garbage      
+-|Garbage(Material)
+
+        
 
 
 
 ### List of the functions
 1.Picks the waste.
+
+
 2.Drops the sand if picked.
+
+
 3.Passes the waste to the container.
 
+### Functional Decomposition
+                      1. Picks the waste
+* sense the waste.
+
+
+* pick the waste.
+
+                        2.Drops the sand
+*
+
+
+*
+
+
+
+                         3.Passes the waste to container.
+* The picked waste is passed.
+
+
+* stores the waste in container.
 
 
 
