@@ -6,7 +6,7 @@
 Inputs|Outputs
 -|-
 Energy|Mechanical Work     
- |Garbage      
+      |Garbage      
 
 
 
