@@ -45,4 +45,14 @@ Energy|Mechanical Work
 
 
 
+### Morphological Chart
+FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
+-|-|-|-|-
+1.Picking of waste|![](http://www.hungary1956-movie.com/Dog/Cat-Pets-Pooper-Pickup-Scooper-Puppy-Waste-Picker-Tidy-For-Small-Medium-Large-XL-Pets-Best-Long-Handle-Portable-Jaw-Claw-Rake-Heavy-Duty-Metal-Springs-Indoor/Outdoor-Use---Grass-Snow-Dirt-F0WO07CHF1R34656-4565_9.jpg)|-|-|-|-
+2.Drops the sand|mesh ![](https://i.ebayimg.com/images/g/0vIAAOSwj85YRpYh/s-l640.jpg)| blower motor ![](https://images-na.ssl-images-amazon.com/images/I/71IUgZ7zhLL._SX466_.jpg)|blower fan ![](https://cdn.shopify.com/s/files/1/0276/2543/products/Blower_Fan_1024x1024.jpg?v=1539978626)|-
+3.store waste in container|plastic bag ![](https://c.shld.net/rpx/i/s/pi/mp/10139695/prod_18650250607?src=http%3A%2F%2Fd1k0ppjronk6up.cloudfront.net%2Fproducts%2F1000001825%2FMaster_Images_Master_Variants_Variant_1500_281432.jpg&d=03d928a4c58d75ba732f4669566a4f7e9ee651eb&hei=245&wid=245&op_sharpen=1&qlt=85)|Trash can ![](https://www.kmart.co.nz/wcsstore/Kmart/images/ncatalog/f/4/38256844-1-f.jpg)|-|-
+4.movement of machine|wheels ![](http://www.tinyosshop.com/image/cache/data/Robotics/wheels/G51764B0F501BE-1-800x800.jpg)|conveyor wheels  
+
+
+
 
