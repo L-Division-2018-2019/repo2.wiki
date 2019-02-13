@@ -9,7 +9,7 @@ Energy|Mechanical Work
 -|Garbage(Material)
 
 ### BLACK BOX
-![](https://user-images.githubusercontent.com/46966415/52735294-443b4380-2fed-11e9-966c-83faa0b3f448.png)        
+       
 
 
 
