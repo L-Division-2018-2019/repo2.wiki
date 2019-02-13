@@ -5,7 +5,8 @@
                          Table.1 List the inputs,outputs of the system
 Inputs|Outputs
 -|-
-Energy|Mechanical Work     
+Energy|Mechanical Work 
+Directions by user|Mechanical work    
 -|Garbage(Material)
 
 ### BLACK BOX
