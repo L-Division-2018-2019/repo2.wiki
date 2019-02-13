@@ -25,9 +25,23 @@ Directions by user|Mechanical work
 
 4.Movement of bot.
 
+
+
+
+|User interaction|System Behaviour|
+|----------------|----------------|
+
        
 ## FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46966415/52738472-bc593780-2ff4-11e9-966d-04bfb02208f3.png) 
+
+
+
+
+
+
+
+
 
 ## GLASS BOX
 ![](https://user-images.githubusercontent.com/46966415/52741400-3ee4f580-2ffb-11e9-89dc-107c9ebe702d.png)
@@ -50,6 +64,10 @@ FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 3.passing the waste|conveyor belt ![](https://cpimg.tistatic.com/03684749/b/5/Conveyor-Belts.jpg)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTitqVoij3pSWp1fo98Ww743px--iM-oy74HqzpMp4eBkLqWoGLFw)|-|-
 4.store waste in container|plastic bag ![](https://c.shld.net/rpx/i/s/pi/mp/10139695/prod_18650250607?src=http%3A%2F%2Fd1k0ppjronk6up.cloudfront.net%2Fproducts%2F1000001825%2FMaster_Images_Master_Variants_Variant_1500_281432.jpg&d=03d928a4c58d75ba732f4669566a4f7e9ee651eb&hei=245&wid=245&op_sharpen=1&qlt=85)| metal Trash can ![](https://www.kmart.co.nz/wcsstore/Kmart/images/ncatalog/f/4/38256844-1-f.jpg)|fiber can ![](https://images.uline.com/is/image//content/dam/images/S/S14000/S-13527W.jpg?$MediumRHD$&iccEmbed=1&icc=AdobeRGB)|-
 5.movement of machine|wheels ![](http://www.tinyosshop.com/image/cache/data/Robotics/wheels/G51764B0F501BE-1-800x800.jpg)|conveyor wheels ![](https://image.ec21.com/image/chinaundercarriage/oimg_GC08465977_CA08466145/6-Ton-Rubber-Crawler-Undercarriage-Rubber-Track-Chassis-.jpg) |-|-
+
+
+
+
 
 ## DESIGN IDEA 1
 ![](https://user-images.githubusercontent.com/46966415/52741785-3214d180-2ffc-11e9-9dd2-ae35fbfa4685.png)
