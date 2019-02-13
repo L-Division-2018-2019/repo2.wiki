@@ -1,5 +1,7 @@
-# Problem Definiation
+# Problem Definition
 ###  Design a machine which should clean the waste which is present only on the sand and the machine should not get stuck in the sand and should be cost efficient.The cost of the machine should not exceed Rs.5000 and should be able to clean upto 5 mts and should work for a time up to  3 hours.Machine should be able to pick up the waste and should be able to drop the sand if any picked and should pass the picked up waste to a container for disposal later.  
+
+***
 
 
                          Table.1 List the inputs,outputs of the system
@@ -12,6 +14,8 @@ Directions by user|Mechanical work
 ## BLACK BOX
 ![](https://user-images.githubusercontent.com/46966415/52735695-2f12e480-2fee-11e9-9ed9-8e82cc5e7674.png)
 
+
+***
 
 
 ## List of the functions
@@ -26,10 +30,29 @@ Directions by user|Mechanical work
 4.Movement of bot.
 
 
+***
 
+
+
+## User interaction-System behaviour table
 
 |User interaction|System Behaviour|
 |----------------|----------------|
+|1)MOVEMENT||
+|Input through Remote|Movement of parts as directed by the user|
+|2)Pick up Waste||
+|Input through Remote|Movement of robotic arm to collect the waste|
+|3)Dropping of Sand||
+||Allowing the sand to drop back through the holes|
+|4)Placing||
+|Input through Remote|Storing the waste in the trash box|
+
+
+
+
+***
+
+
 
        
 ## FUNCTIONAL TREE
@@ -42,6 +65,8 @@ Directions by user|Mechanical work
 
 
 
+***
+
 
 ## GLASS BOX
 ![](https://user-images.githubusercontent.com/46966415/52741400-3ee4f580-2ffb-11e9-89dc-107c9ebe702d.png)
@@ -52,6 +77,8 @@ Directions by user|Mechanical work
 
 
 
+
+***
 
 
 
@@ -67,6 +94,8 @@ FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 
+
+***
 
 
 ## DESIGN IDEA 1
