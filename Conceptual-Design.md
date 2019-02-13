@@ -9,12 +9,12 @@ Energy|Mechanical Work
 Directions by user|Mechanical work    
 -|Garbage(Material)
 
-### BLACK BOX
+## BLACK BOX
 ![](https://user-images.githubusercontent.com/46966415/52735695-2f12e480-2fee-11e9-9ed9-8e82cc5e7674.png)
 
 
 
-### List of the functions
+## List of the functions
 1.Picks the waste.
 
 
@@ -26,10 +26,10 @@ Directions by user|Mechanical work
 4.Movement of bot.
 
        
-###FUNCTIONAL TREE
+##FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46966415/52738472-bc593780-2ff4-11e9-966d-04bfb02208f3.png) 
 
-### GLASS BOX
+## GLASS BOX
 ![](https://user-images.githubusercontent.com/46966415/52741400-3ee4f580-2ffb-11e9-89dc-107c9ebe702d.png)
 
 
@@ -42,7 +42,7 @@ Directions by user|Mechanical work
 
 
 
-### Morphological Chart
+## Morphological Chart
 FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 -|-|-|-|-
 1.Picking of waste|![](http://www.hungary1956-movie.com/Dog/Cat-Pets-Pooper-Pickup-Scooper-Puppy-Waste-Picker-Tidy-For-Small-Medium-Large-XL-Pets-Best-Long-Handle-Portable-Jaw-Claw-Rake-Heavy-Duty-Metal-Springs-Indoor/Outdoor-Use---Grass-Snow-Dirt-F0WO07CHF1R34656-4565_9.jpg)|![](https://www.oreilly.com/library/view/mastering-ros-for/9781788478953/assets/45eac52e-40da-4b8e-a35b-3e6a59f07139.jpg)|![](https://i.ytimg.com/vi/860LJxp8wfk/maxresdefault.jpg)|-|-
@@ -51,7 +51,7 @@ FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 4.store waste in container|plastic bag ![](https://c.shld.net/rpx/i/s/pi/mp/10139695/prod_18650250607?src=http%3A%2F%2Fd1k0ppjronk6up.cloudfront.net%2Fproducts%2F1000001825%2FMaster_Images_Master_Variants_Variant_1500_281432.jpg&d=03d928a4c58d75ba732f4669566a4f7e9ee651eb&hei=245&wid=245&op_sharpen=1&qlt=85)| metal Trash can ![](https://www.kmart.co.nz/wcsstore/Kmart/images/ncatalog/f/4/38256844-1-f.jpg)|fiber can ![](https://images.uline.com/is/image//content/dam/images/S/S14000/S-13527W.jpg?$MediumRHD$&iccEmbed=1&icc=AdobeRGB)|-
 5.movement of machine|wheels ![](http://www.tinyosshop.com/image/cache/data/Robotics/wheels/G51764B0F501BE-1-800x800.jpg)|conveyor wheels ![](https://image.ec21.com/image/chinaundercarriage/oimg_GC08465977_CA08466145/6-Ton-Rubber-Crawler-Undercarriage-Rubber-Track-Chassis-.jpg) |-|-
 
-### DESIGN IDEA 1
+## DESIGN IDEA 1
 ![](https://user-images.githubusercontent.com/46966415/52741785-3214d180-2ffc-11e9-9dd2-ae35fbfa4685.png)
 
 
