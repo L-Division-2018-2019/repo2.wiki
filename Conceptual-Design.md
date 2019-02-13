@@ -9,8 +9,10 @@ Energy|Mechanical Work
 -|Garbage(Material)
 
 ### BLACK BOX
-![](https://user-images.githubusercontent.com/46966415/52735695-2f12e480-2fee-11e9-9ed9-8e82cc5e7674.png)       
-
+![](https://user-images.githubusercontent.com/46966415/52735695-2f12e480-2fee-11e9-9ed9-8e82cc5e7674.png)
+       
+###FUNCTIONAL TREE
+![](https://user-images.githubusercontent.com/46966415/52738472-bc593780-2ff4-11e9-966d-04bfb02208f3.png) 
 
 
 ### List of the functions
