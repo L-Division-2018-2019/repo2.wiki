@@ -9,7 +9,7 @@ Energy|Mechanical Work
 -|Garbage(Material)
 
 ### BLACK BOX
-       
+![](https://user-images.githubusercontent.com/46966415/52735695-2f12e480-2fee-11e9-9ed9-8e82cc5e7674.png)       
 
 
 
@@ -22,26 +22,13 @@ Energy|Mechanical Work
 
 3.Passes the waste to the container.
 
+4.Movement of bot.
+
 ### Functional Decomposition
-                      1. Picks the waste
-* sense the waste.
-
-
-* pick the waste.
-
-                        2.Drops the sand
-*
-
-
-*
+                     
 
 
 
-                         3.Passes the waste to container.
-* The picked waste is passed.
-
-
-* stores the waste in container.
 
 
 
