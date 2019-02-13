@@ -26,7 +26,7 @@ Directions by user|Mechanical work
 4.Movement of bot.
 
        
-##FUNCTIONAL TREE
+## FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46966415/52738472-bc593780-2ff4-11e9-966d-04bfb02208f3.png) 
 
 ## GLASS BOX
