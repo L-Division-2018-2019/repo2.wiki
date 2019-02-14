@@ -118,8 +118,10 @@ FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 
-
-
-
-
-***
+## PUGH Chart
+|Objectives|Weightage|
+|----------|---------|
+|Safety|9|
+|Ease of use|8|
+|Cost|7|
+|Use of standard parts|6|
