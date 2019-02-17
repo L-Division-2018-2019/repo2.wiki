@@ -38,3 +38,47 @@ The Best Concept Selected is Design Idea 2.
 
 
 ***
+## Justification
+# 1)Design 1
+
+|Objective|Score Given|Justification|
+|---------|-----------|-------------|
+|Safety|||
+|Ease of Use|||
+|Ability to Load|||
+|Cost|||
+|Use of Standard Use|||
+
+
+# 2)Design 2
+
+|Objective|Score Given|Justification|
+|---------|-----------|-------------|
+|Safety|0|Datum|
+|Ease of Use|0|Datum|
+|Ability to Load|0|Datum|
+|Cost|0|Datum|
+|Use of Standard Use|0|Datum|
+
+
+# 3)Design 3
+
+|Objective|Score Given|Justification|
+|---------|-----------|-------------|
+|Safety|||
+|Ease of Use|||
+|Ability to Load|||
+|Cost|||
+|Use of Standard Use|||
+
+
+
+# 4)Design 4
+
+|Objective|Score Given|Justification|
+|---------|-----------|-------------|
+|Safety|||
+|Ease of Use|||
+|Ability to Load|||
+|Cost|||
+|Use of Standard Use|||
