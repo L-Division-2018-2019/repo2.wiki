@@ -86,3 +86,48 @@ The Best Concept Selected is Design Idea 2.
 
 
 ## Clustering of Functions and Sub-Functions into Sub-System in a Functional Tree 
+
+***
+
+<img width="369" alt="52738472-bc593780-2ff4-11e9-966d-04bfb02208f3" src="https://user-images.githubusercontent.com/46890629/52919525-378a5880-3329-11e9-803f-96af7c1663bd.png">
+
+
+***
+## Identified List of Sub-Systems:<br>
+
+1)Movement<br>
+2)Collection of the Waste<br>
+3)Notifying the User<br>
+
+## Functional Tree v/s Component Hierarchy
+
+1.Sub-System 1
+
+|Interactions|Sub System 2|Sub System 3|
+|------------|------------|------------|
+|Energy interaction|||
+|Data interaction|||
+|Material interaction|||
+|Spatial interaction|||
+
+
+
+2.Sub-System 2
+
+|Interactions|Sub System 1|Sub System 3|
+|------------|------------|------------|
+|Energy interaction|||
+|Data interaction|||
+|Material interaction|||
+|Spatial interaction|||
+
+
+
+3.Sub-System 3
+
+|Interactions|Sub System 1|Sub System 2|
+|------------|------------|------------|
+|Energy interaction|||
+|Data interaction|||
+|Material interaction|||
+|Spatial interaction|||
