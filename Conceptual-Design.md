@@ -118,27 +118,3 @@ FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 
-## PUGH Chart
-|Objectives|Weightage|
-|----------|---------|
-|Safety|9|
-|Ease of use|8|
-|Cost|7|
-|Use of standard parts|6|
-
-
-|Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|----------|-------------|-------------|-------------|-------------|
-|Safety|0|Datum|-|0|
-|Ease of use|-|Datum|-|0|
-|Cost|-|Datum|0|0|
-|Use of standard parts|-|Datum|-|-|
-|Score(+)|0|0|0|0|
-|Score(-)|21|0|23|6|
-Total|-21|0|-23|-6|
-
-The Best Concept Selected is Design Idea 2.
-***
-
-
-***
