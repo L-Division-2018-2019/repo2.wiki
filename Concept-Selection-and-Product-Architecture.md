@@ -39,7 +39,7 @@ The Best Concept Selected is Design Idea 2.
 
 ***
 ## Justification
-# 1)Design 1
+### 1)Design 1
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
@@ -50,7 +50,7 @@ The Best Concept Selected is Design Idea 2.
 |Use of Standard Use|||
 
 
-# 2)Design 2
+### 2)Design 2
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
@@ -61,7 +61,7 @@ The Best Concept Selected is Design Idea 2.
 |Use of Standard Use|0|Datum|
 
 
-# 3)Design 3
+### 3)Design 3
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
@@ -73,7 +73,7 @@ The Best Concept Selected is Design Idea 2.
 
 
 
-# 4)Design 4
+### 4)Design 4
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
@@ -82,3 +82,7 @@ The Best Concept Selected is Design Idea 2.
 |Ability to Load|||
 |Cost|||
 |Use of Standard Use|||
+
+
+
+## Clustering of Functions and Sub-Functions into Sub-System in a Functional Tree 
