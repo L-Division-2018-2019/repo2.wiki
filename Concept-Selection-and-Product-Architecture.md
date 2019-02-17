@@ -33,11 +33,7 @@
 |Score(-)|21|0|23|6|
 Total|-21|0|-23|-6|
 
-The Best Concept Selected is Design Idea 2.
-***
 
-
-***
 ## Justification
 ### 1)Design 1
 
@@ -83,6 +79,12 @@ The Best Concept Selected is Design Idea 2.
 |Cost|||
 |Use of Standard Use|||
 
+
+The Best Concept Selected is Design Idea 2.
+***
+
+
+***
 
 
 ## Clustering of Functions and Sub-Functions into Sub-System in a Functional Tree 
