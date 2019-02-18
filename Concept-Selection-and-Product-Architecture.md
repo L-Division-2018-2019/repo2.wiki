@@ -103,6 +103,10 @@ The Best Concept Selected is Design Idea 2.
 
 ## Functional Tree v/s Component Hierarchy
 
+
+<img width="960" alt="untitle" src="https://user-images.githubusercontent.com/46890629/52944112-b23c8d80-3394-11e9-834e-2ea493fbd7d0.png">
+
+
 ***
 ## System Interaction Details table
 
