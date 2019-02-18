@@ -111,9 +111,10 @@ Total|-2|0|-6|-36|
 ## System Interaction Details table
 
 
-1.Sub-System 1
+1.Sub-System 1 
+movement
 
-|Interactions|Sub System 2|Sub System 3|
+|Interactions|Sub System 2<br>collection of waste|Sub System 3<br>notify user|
 |------------|------------|------------|
 |Energy interaction|NO|NO|
 |Data interaction|YES|NO|
@@ -123,8 +124,9 @@ Total|-2|0|-6|-36|
 
 
 2.Sub-System 2
+collection of waste
 
-|Interactions|Sub System 1|Sub System 3|
+|Interactions|Sub System 1<br>movement|Sub System 3<br>notify user|
 |------------|------------|------------|
 |Energy interaction|YES|NO|
 |Data interaction|NO|YES|
@@ -134,8 +136,9 @@ Total|-2|0|-6|-36|
 
 
 3.Sub-System 3
+notify user
 
-|Interactions|Sub System 1|Sub System 2|
+|Interactions|Sub System 1<br>movement|Sub System 2<br>collection of waste|
 |------------|------------|------------|
 |Energy interaction|NO|NO|
 |Data interaction|NO|YES|
