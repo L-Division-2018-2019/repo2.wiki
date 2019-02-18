@@ -112,7 +112,7 @@ FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 ***
 ## DESIGN IDEA 4
-![img-20190213-wa0013](https://user-images.githubusercontent.com/46890629/52747413-b9b50d00-3009-11e9-84eb-6198cc301f88.jpg)
+
 
 ***
 
