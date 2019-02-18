@@ -107,10 +107,10 @@ The Best Concept Selected is Design Idea 2.
 
 |Interactions|Sub System 2|Sub System 3|
 |------------|------------|------------|
-|Energy interaction|||
-|Data interaction|||
-|Material interaction|||
-|Spatial interaction|||
+|Energy interaction|NO|NO|
+|Data interaction|YES|NO|
+|Material interaction|YES|NO|
+|Spatial interaction|YES|NO|
 
 
 
@@ -118,10 +118,10 @@ The Best Concept Selected is Design Idea 2.
 
 |Interactions|Sub System 1|Sub System 3|
 |------------|------------|------------|
-|Energy interaction|||
-|Data interaction|||
-|Material interaction|||
-|Spatial interaction|||
+|Energy interaction|YES|NO|
+|Data interaction|NO|YES|
+|Material interaction|YES|NO|
+|Spatial interaction|YES|NO|
 
 
 
@@ -129,7 +129,7 @@ The Best Concept Selected is Design Idea 2.
 
 |Interactions|Sub System 1|Sub System 2|
 |------------|------------|------------|
-|Energy interaction|||
-|Data interaction|||
-|Material interaction|||
-|Spatial interaction|||
+|Energy interaction|NO|NO|
+|Data interaction|NO|YES|
+|Material interaction|NO|NO|
+|Spatial interaction|NO|NO|
