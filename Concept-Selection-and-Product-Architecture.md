@@ -1,5 +1,5 @@
 ## List of Objectives-<br>
-1)Safety<br>
+1)Picking Ability<br>
 2)Ease of use<br>
 3)Ability to load<br>
 4)Cost<br>
@@ -14,7 +14,7 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Safety|9|
+|Picking ability|9|
 |Ease of use|8|
 |Ability to load|7|
 |Cost|7|
@@ -24,7 +24,7 @@
 
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
-|Safety|0|Datum|-|-|
+|Picking ability|0|Datum|-|-|
 |Ease of use|-|Datum|-|0|
 |Ability to load|-|Datum|+|0|
 |Cost|-|Datum|0|--|
