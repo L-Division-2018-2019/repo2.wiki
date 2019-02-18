@@ -111,8 +111,7 @@ Total|-2|0|-6|-36|
 ## System Interaction Details table
 
 
-1.Sub-System 1 
-movement
+1.Sub-System 1 <br>movement
 
 |Interactions|Sub System 2<br>collection of waste|Sub System 3<br>notify user|
 |------------|------------|------------|
@@ -123,8 +122,7 @@ movement
 
 
 
-2.Sub-System 2
-collection of waste
+2.Sub-System 2<br>collection of waste
 
 |Interactions|Sub System 1<br>movement|Sub System 3<br>notify user|
 |------------|------------|------------|
@@ -135,8 +133,7 @@ collection of waste
 
 
 
-3.Sub-System 3
-notify user
+3.Sub-System 3<br>notify user
 
 |Interactions|Sub System 1<br>movement|Sub System 2<br>collection of waste|
 |------------|------------|------------|
