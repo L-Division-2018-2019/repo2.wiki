@@ -24,14 +24,14 @@
 
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
-|Picking ability|0|Datum|-|-|
-|Ease of use|-|Datum|-|0|
-|Ability to load|-|Datum|+|0|
-|Cost|-|Datum|0|--|
-|Use of standard parts|-|Datum|-|0|
-|Score(+)|0|0|7|0|
-|Score(-)|28|0|23|-23|
-Total|-28|0|-16|-23|
+|Picking ability|-|Datum|0|-|
+|Ease of use|0|Datum|0|0|
+|Ability to load|0|Datum|0|-|
+|Cost|+|Datum|0|--|
+|Use of standard parts|0|Datum|-|-|
+|Score(+)|7|0|0|0|
+|Score(-)|9|0|6|36|
+Total|-2|0|-6|-36|
 
 
 ## Justification
@@ -39,18 +39,18 @@ Total|-28|0|-16|-23|
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
-|Safety|||
-|Ease of Use|||
-|Ability to Load|||
-|Cost|||
-|Use of Standard Use|||
+|Picking ability|-|As it is only two clawed its radius of picking objects is less|
+|Ease of Use|0|It is used with a remote just like other designs|
+|Ability to Load|0|It can load as much as the datum |
+|Cost|+|It uses minimal parts as compared to others therefore cost efficient|
+|Use of Standard Use|0|All the parts used in this design are easily available as compared to the datum|
 
 
 ### 2)Design 2
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
-|Safety|0|Datum|
+|Picking ability|0|Datum|
 |Ease of Use|0|Datum|
 |Ability to Load|0|Datum|
 |Cost|0|Datum|
@@ -61,11 +61,11 @@ Total|-28|0|-16|-23|
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
-|Safety|||
-|Ease of Use|||
-|Ability to Load|||
-|Cost|||
-|Use of Standard Use|||
+|Picking ability|0|It has a big metal claw picking up objects so it is pretty same as the shovel design|
+|Ease of Use|0|It is remotely used just as other designs|
+|Ability to Load|0|It has the same box as the datum so same amount materials can be stored|
+|Cost|0|As we are not using very much different materials from the datum it is almost same as it is|
+|Use of Standard Use|-|Metals claws are not readily available we will have to make it using single metal claw by joining with others|
 
 
 
@@ -73,11 +73,11 @@ Total|-28|0|-16|-23|
 
 |Objective|Score Given|Justification|
 |---------|-----------|-------------|
-|Safety|||
-|Ease of Use|||
-|Ability to Load|||
-|Cost|||
-|Use of Standard Use|||
+|Picking ability|-|Its metal claws are smaller than the other designs|
+|Ease of Use|0|Remotely controlled same as other designs|
+|Ability to Load|-|We have to use an external bag in order to store the waste|
+|Cost|--|Robotic legs are very costly compared to the other wheels|
+|Use of Standard Use|-|As robotic legs are difficult to get it is not recommended|
 
 
 The Best Concept Selected is Design Idea 2.
