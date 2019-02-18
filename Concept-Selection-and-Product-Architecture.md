@@ -24,14 +24,14 @@
 
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
-|Safety|0|Datum|-|0|
+|Safety|0|Datum|-|-|
 |Ease of use|-|Datum|-|0|
-|Ability to load|||||
-|Cost|-|Datum|0|0|
-|Use of standard parts|-|Datum|-|-|
-|Score(+)|0|0|0|0|
-|Score(-)|21|0|23|6|
-Total|-21|0|-23|-6|
+|Ability to load|-|Datum|+|0|
+|Cost|-|Datum|0|--|
+|Use of standard parts|-|Datum|-|0|
+|Score(+)|0|0|7|0|
+|Score(-)|28|0|23|-23|
+Total|-28|0|-16|-23|
 
 
 ## Justification
