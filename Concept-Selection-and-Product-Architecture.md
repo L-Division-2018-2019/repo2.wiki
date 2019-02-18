@@ -80,7 +80,7 @@ Total|-2|0|-6|-36|
 |Use of Standard Use|-|As robotic legs are difficult to get it is not recommended|
 
 
-# The Best Concept Selected is Design Idea 2.
+### The Best Concept Selected is Design Idea 2.
 ***
 ![img-20190214-wa0007](https://user-images.githubusercontent.com/46890629/52746635-fa138b80-3007-11e9-8be5-ba51c4e82dc1.jpg)
 
